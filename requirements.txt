@@ -1,0 +1,4 @@
+streamlit
+scikit-learn
+sentence-transformers
+numpy
